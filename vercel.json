@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "https://nebashop.ai.studio/"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://nebashop.ai.studio/$1"
+    }
+  ]
+}
